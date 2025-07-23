@@ -1,0 +1,5 @@
+bottle,100
+bag,650
+book,500
+file,40
+box,250
